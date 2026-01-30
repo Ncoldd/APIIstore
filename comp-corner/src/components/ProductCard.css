@@ -1,0 +1,38 @@
+/* Ai assisted */
+
+.product-card {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 16px;
+  max-width: 250px;
+  background-color: #fff;
+  text-align: center;
+  font-family: Arial, sans-serif;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  margin: 10px;
+}
+
+.product-card img {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+
+.product-card h2 {
+  font-size: 1.2rem;
+  margin: 8px 0;
+}
+
+.product-card p {
+  font-size: 0.9rem;
+  color: #555;
+  margin: 6px 0;
+}
+
+.product-card .price {
+  font-weight: bold;
+  font-size: 1rem;
+  color: #222;
+  margin-top: 10px;
+}
+

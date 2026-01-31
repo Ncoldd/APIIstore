@@ -44,7 +44,6 @@
   color: white;
   cursor: pointer;
   font-size: 1rem;
-  transition: background-color 0.2s ease;
 }
 
 .hero-content button:hover {

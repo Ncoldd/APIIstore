@@ -1,10 +1,11 @@
-import React from "react";
+﻿import React from "react";
 import "./Header.css"; 
 
-const Header = ({ storeName }) => {
+const Header = ({ storeName, cartCount }) => {
   return (
     <header className="header">
       <h1>{storeName}</h1>
+
       <nav>
         <ul style={{
           display: "flex",
@@ -19,6 +20,12 @@ const Header = ({ storeName }) => {
           <li>Contact</li>
         </ul>
       </nav>
+
+      <div className="cart-container"> 
+      <span className="cart-icon">🛒</span> 
+      <span className="cart-count">{cartCount}</span>
+      </div>
+
     </header>
   );
 };

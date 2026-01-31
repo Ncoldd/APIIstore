@@ -1,14 +1,17 @@
 import React from "react";
 import "./ProductCard.css";
 
-const ProductCard = ({ name, price, image, description }) => {
-
+const ProductCard = ({ product, onAddToCart }) => {
   return (
     <div className="product-card">
-      <img src={image} alt={name} />
-      <h2>{name}</h2>
-      <p>{description}</p>
-      <p className="price">${price}</p>
+      <img src={product.image} alt={product.name} />
+      <h2>{product.name}</h2>
+      <p>{product.description}</p>
+      <p className="price">${product.price}</p>
+
+      <button onClick={() => onAddToCart(product)}>
+        Add to Cart
+      </button>
     </div>
   );
 };

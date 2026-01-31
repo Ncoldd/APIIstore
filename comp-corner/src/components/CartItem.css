@@ -1,0 +1,44 @@
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 1px solid #ddd;
+  padding: 10px 16px;
+  border-radius: 6px;
+  margin: 8px 0;
+  font-family: Arial, sans-serif;
+  background-color: #fff;
+}
+
+.cart-item-name {
+  flex: 2;
+  color: #555;
+}
+
+.cart-item-price {
+  flex: 1;
+  text-align: right;
+}
+
+.cart-item-remove {
+  flex: 0;
+  margin-left: 10px;
+  padding: 4px 8px;
+  background-color: red;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.cart-item-remove:hover {
+  background-color: darkred;
+}
+
+.cart-empty {
+  text-align: center;
+  font-style: italic;
+  margin-top: 10px;
+  color: #999;
+}
+

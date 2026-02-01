@@ -18,6 +18,7 @@
 .cart-item-price {
   flex: 1;
   text-align: right;
+  color: #555;
 }
 
 .cart-item-remove {

@@ -1,5 +1,6 @@
 ﻿import React from "react";
-import "./Header.css"; 
+import { Link } from "react-router-dom";
+import "./Header.css";
 
 const Header = ({ storeName, cartCount }) => {
   return (
@@ -7,25 +8,31 @@ const Header = ({ storeName, cartCount }) => {
       <h1>{storeName}</h1>
 
       <nav>
-        <ul style={{
-          display: "flex",
-          listStyle: "none",
-          gap: "16px",
-          margin: 0,
-          padding: 0
-        }}>
-          <li>Home</li>
-          <li>Products</li>
-          <li>About</li>
-          <li>Contact</li>
+        <ul
+          style={{
+            display: "flex",
+            listStyle: "none",
+            gap: "16px",
+            margin: 0,
+            padding: 0,
+            alignItems: "center"
+          }}
+        >
+          <li>
+            <Link to="/">Home</Link>
+          </li>
+          <li>
+            <Link to="/products">Products</Link>
+          </li>
+
+          <li className="cart-container">
+            <Link to="/cart" style={{ position: "relative" }}>
+              <span className="cart-icon">🛒</span>
+              <span className="cart-count">{cartCount}</span>
+            </Link>
+          </li>
         </ul>
       </nav>
-
-      <div className="cart-container"> 
-      <span className="cart-icon">🛒</span> 
-      <span className="cart-count">{cartCount}</span>
-      </div>
-
     </header>
   );
 };
